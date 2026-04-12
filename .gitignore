@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database - never upload this
+database/full_database.xml
+database/*.xml
+ml/saved_model/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Mac
+.DS_Store
+
+# Environment
+.env
+*.env
